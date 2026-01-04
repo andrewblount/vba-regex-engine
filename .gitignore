@@ -1,0 +1,38 @@
+# VBA/VB6 specific
+*.vbw
+*.vbp.user
+*.frx
+
+# Microsoft Access specific
+*.ldb
+*.laccdb
+*.accdb.bak
+*.mdb.bak
+
+# Backup files
+*~
+*.bak
+*.tmp
+*.old
+
+# Windows specific
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS specific
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE specific
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Compiled output (if any)
+*.dll
+*.exe
+*.ocx
+
